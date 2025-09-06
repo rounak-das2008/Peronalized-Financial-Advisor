@@ -8,6 +8,7 @@ dependencies = [
     "pandas>=2.3.0",
     "plotly>=6.1.2",
     "scikit-learn>=1.7.0",
+    "statsmodels>=0.14.0",
     "streamlit>=1.46.0",
     "google-cloud-aiplatform>=1.38.0",
     "google-auth>=2.23.0",
